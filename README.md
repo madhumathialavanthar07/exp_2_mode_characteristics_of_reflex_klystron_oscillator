@@ -69,11 +69,12 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Observation
 
-*(Include your own table relevant to the experiment.)*
+<img width="658" height="821" alt="image" src="https://github.com/user-attachments/assets/c4db2a30-8b33-419c-92cc-f19446f096a6" />
 
 ## Graph
 
-*(Include your own graph relevant to the experiment.)*
+<img width="1041" height="912" alt="image" src="https://github.com/user-attachments/assets/5e596f99-a291-4573-9a66-1358d9d362fd" />
+
 
 ## Precautions
 
@@ -90,4 +91,4 @@ As the bunches pass back through the resonator grids they interact with the gap 
 
 ## Conclusion
 
-*(Write your own.)*
+The mode characteristics of a reflex klystron is studied and the mode number, transit time, electronic tuning range (ETR) and electronic tuning sensitivity (ETS) is determined.
